@@ -1,0 +1,39 @@
+来源URL: https://ucl.ac.uk/module-catalogue/modules/scientific-computing-individual-research-project-PHAS0077
+抓取方式: 用户本人 Chrome 浏览器已打开页面，经辅助功能树读取页面文本（UCL 官网有 Cloudflare 人机验证，未绕过）
+抓取日期: 2026-12-20
+页面显示学年: 见正文（目录当前为 2026/27 版本）
+========================================
+Scientific Computing Individual Research Project (PHAS0077)
+Key information
+Faculty
+Faculty of Mathematical and Physical Sciences
+Teaching department
+Physics and Astronomy
+Credit value
+60
+Restrictions
+N/A
+Timetable
+Link to online timetable
+Alternative credit options
+There are no alternative credit options available for this module.
+Description
+This module aims encourage independent research skills by requiring students to a research project with a programming component. At the end of the project, the student is required to submit a detailed project report, written in the same style as a scientific paper, to submit for marking a copy of their program and to give a 20-minute presentation of their results. Each student has a project supervisor, who should be skilled in the chosen research topic, and whose task it is to define a project whose goals are capable of being achieved within the time available. The supervisor will advise the student on suitable programming and other techniques that are needed for the research project.
+Module deliveries for 2026/27 academic year
+Intended teaching term: Terms 1 and 2     Postgraduate (FHEQ Level 7)
+Teaching and assessment
+Mode of study
+In person
+Methods of assessment
+60% Dissertations, extended projects, and reports 20% Viva or oral presentation 20% Coursework
+Mark scheme
+Numeric Marks
+Other information
+Number of students on module in previous year
+63
+Module leader
+Dr Nikos Nikolaou
+Who to contact for more information
+g.giannopoulos@ucl.ac.uk
+Last updated
+This module description was last updated on 25th August 2026.

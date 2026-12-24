@@ -1,0 +1,154 @@
+{
+ "note": "逐课描比对结果：7 门授课课程的 Description 段在存档版与现行版逐词一致（difflib ratio=1.0）",
+ "modules": [
+  {
+   "course_code": "COMP0120",
+   "official_url": "https://www.ucl.ac.uk/module-catalogue/modules/numerical-optimisation-COMP0120",
+   "live_capture": {
+    "file": "COMP0120.txt",
+    "page_session": "2026/27",
+    "captured": "2026-12-20",
+    "method": "用户本人 Chrome 已打开页面，辅助功能树读取",
+    "sha256": "f95961508a3a84bea4e0f8ebd39e5ba9b711c99f9902e7865cf8390ecde08f02"
+   },
+   "archived_copy": {
+    "file": "wayback/numerical-optimisation-COMP0120.20250618165926.html",
+    "page_session": "2025/26",
+    "source": "https://web.archive.org/web/20250618165926/https://www.ucl.ac.uk/module-catalogue/modules/numerical-optimisation-COMP0120",
+    "sha256": "952f1fda59df611389657a53dbf22d512e4336b77e869d23cd028e40b8d3a083"
+   },
+   "applicability_2025_26": "同学年存档原文"
+  },
+  {
+   "course_code": "COMP0197",
+   "official_url": "https://www.ucl.ac.uk/module-catalogue/modules/applied-deep-learning-COMP0197",
+   "live_capture": {
+    "file": "COMP0197.txt",
+    "page_session": "2026/27",
+    "captured": "2026-12-20",
+    "method": "用户本人 Chrome 已打开页面，辅助功能树读取",
+    "sha256": "1c933ff38e1dbd336da7246fa5dbe407c93d335d35eed441972e2a04b3bd8114"
+   },
+   "archived_copy": {
+    "file": "wayback/applied-deep-learning-COMP0197.20250925124043.html",
+    "page_session": "2025/26",
+    "source": "https://web.archive.org/web/20250925124043/https://www.ucl.ac.uk/module-catalogue/modules/applied-deep-learning-COMP0197",
+    "sha256": "06ac633f76c33b27f29c82d7914a52a7225ac4cd194de1a2c64ddeb904381419"
+   },
+   "applicability_2025_26": "同学年存档原文"
+  },
+  {
+   "course_code": "COMP0210",
+   "official_url": "https://www.ucl.ac.uk/module-catalogue/modules/research-computing-with-c-COMP0210",
+   "live_capture": {
+    "file": "COMP0210.txt",
+    "page_session": "2026/27",
+    "captured": "2026-12-20",
+    "method": "用户本人 Chrome 已打开页面，辅助功能树读取",
+    "sha256": "46c676507527331ce133b9de5b0f6daf85448644158434df0ede9b963f3c80e5"
+   },
+   "archived_copy": {
+    "file": "wayback/research-computing-with-c-COMP0210.20250618165923.html",
+    "page_session": "2025/26",
+    "source": "https://web.archive.org/web/20250618165923/https://www.ucl.ac.uk/module-catalogue/modules/research-computing-with-c-COMP0210",
+    "sha256": "a589f3225ca73b3cd654897fd55ada5e0155b2c8be8211de515c52fd467831e6"
+   },
+   "applicability_2025_26": "同学年存档原文"
+  },
+  {
+   "course_code": "COMP0233",
+   "official_url": "https://www.ucl.ac.uk/module-catalogue/modules/research-software-engineering-with-python-COMP0233",
+   "live_capture": {
+    "file": "COMP0233.txt",
+    "page_session": "2026/27",
+    "captured": "2026-12-20",
+    "method": "用户本人 Chrome 已打开页面，辅助功能树读取",
+    "sha256": "dd2dd0e26055377daf642fc75175f2066851b58798718ba118d85caab122c1fe"
+   },
+   "archived_copy": {
+    "file": "wayback/research-software-engineering-with-python-COMP0233.20241227104659.html",
+    "page_session": "2024/25",
+    "source": "https://web.archive.org/web/20241227104659/https://www.ucl.ac.uk/module-catalogue/modules/research-software-engineering-with-python-COMP0233",
+    "sha256": "4447b42aeb3d4bc9cf1b44fcee47d9283e67a520a50ecffb5c372494e8be966e"
+   },
+   "applicability_2025_26": "2024/25 存档与 2026/27 现行课描逐词一致，2025/26 内容不变（夹逼依据）"
+  },
+  {
+   "course_code": "PHAS0102",
+   "official_url": "https://www.ucl.ac.uk/module-catalogue/modules/techniques-of-high-performance-computing-PHAS0102",
+   "live_capture": {
+    "file": "PHAS0102.txt",
+    "page_session": "2026/27",
+    "captured": "2026-12-20",
+    "method": "用户本人 Chrome 已打开页面，辅助功能树读取",
+    "sha256": "91c5648a2c0340279bb9753fa143532790b7c6c2ca65e623a5f10c81f88e4cbb"
+   },
+   "archived_copy": {
+    "file": "wayback/techniques-of-high-performance-computing-PHAS0102.20241227011243.html",
+    "page_session": "2024/25",
+    "source": "https://web.archive.org/web/20241227011243/https://www.ucl.ac.uk/module-catalogue/modules/techniques-of-high-performance-computing-PHAS0102",
+    "sha256": "269a3f1245b23178e4556826c4a8f1810536fef800a4bcecb4d0dbdfebb9595c"
+   },
+   "applicability_2025_26": "2024/25 存档与 2026/27 现行课描逐词一致，2025/26 内容不变（夹逼依据）"
+  },
+  {
+   "course_code": "SPCE0038",
+   "official_url": "https://www.ucl.ac.uk/module-catalogue/modules/machine-learning-with-big-data-SPCE0038",
+   "live_capture": {
+    "file": "SPCE0038.txt",
+    "page_session": "2026/27",
+    "captured": "2026-12-20",
+    "method": "用户本人 Chrome 已打开页面，辅助功能树读取",
+    "sha256": "1fb8c74d4f6474bbdbb19639c40da2ca94f49e3528ab2327e55ac761cd741751"
+   },
+   "archived_copy": {
+    "file": "wayback/machine-learning-with-big-data-SPCE0038.20251203191800.html",
+    "page_session": "2025/26",
+    "source": "https://web.archive.org/web/20251203191800/https://www.ucl.ac.uk/module-catalogue/modules/machine-learning-with-big-data-SPCE0038",
+    "sha256": "03da143c25e4190358cd8d287447326ffc65d506ebaf6c2f8c1b848c095a3039"
+   },
+   "applicability_2025_26": "同学年存档原文"
+  },
+  {
+   "course_code": "PHAS0001",
+   "official_url": "https://www.ucl.ac.uk/module-catalogue/modules/research-essay-PHAS0001",
+   "live_capture": {
+    "file": "PHAS0001.txt",
+    "page_session": "2026/27",
+    "captured": "2026-12-20",
+    "method": "用户本人 Chrome 已打开页面，辅助功能树读取",
+    "sha256": "f4dc1b530f3cb99fae1b61786391b115292336fc71bc3a1cae6c661f61f5510b"
+   },
+   "archived_copy": {
+    "file": "wayback/research-essay-PHAS0001.20240722182303.html",
+    "page_session": "2024/25",
+    "source": "https://web.archive.org/web/20240722182303/https://www.ucl.ac.uk/module-catalogue/modules/research-essay-PHAS0001",
+    "sha256": "270418d6c751e58d7639bf63d543bec0ac027e641ed4b7195551a4f4678602e3"
+   },
+   "applicability_2025_26": "2024/25 存档与 2026/27 现行课描逐词一致，2025/26 内容不变（夹逼依据）"
+  },
+  {
+   "course_code": "PHAS0077",
+   "official_url": "https://www.ucl.ac.uk/module-catalogue/modules/scientific-computing-individual-research-project-PHAS0077",
+   "live_capture": {
+    "file": "PHAS0077.txt",
+    "page_session": "2026/27",
+    "captured": "2026-12-20",
+    "method": "用户本人 Chrome 已打开页面，辅助功能树读取",
+    "sha256": "e4f2d58e3443596b56a859752963dc35e54ac057203a06e6f51c082933a005c4"
+   },
+   "applicability_2025_26": "仅 2026/27 现行版可读；无 2025/26 存档。本课为学位论文/项目，只用于实践与研究环节说明，不进课程对应"
+  },
+  {
+   "course_code": "programme",
+   "official_url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/scientific-and-data-intensive-computing-msc",
+   "live_capture": {
+    "file": "programme.txt",
+    "page_session": "2027 entry",
+    "captured": "2026-12-20",
+    "sha256": "78dddeee168a034fcaaf2b253d2b85870061ab70e9d0e4d0eb7e790c6df1a28b"
+   },
+   "applicability_2025_26": "现行项目页（2027 入学）；Wayback 仅有 2026-12 抓取，无 2025 版"
+  }
+ ]
+}

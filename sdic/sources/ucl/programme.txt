@@ -1,0 +1,86 @@
+来源URL: https://ucl.ac.uk/study/prospective-students/graduate/courses/scientific-and-data-intensive-computing-msc
+抓取方式: 用户本人 Chrome 浏览器已打开页面，经辅助功能树读取页面文本（UCL 官网有 Cloudflare 人机验证，未绕过）
+抓取日期: 2026-12-20
+页面显示学年: 见正文（目录当前为 2026/27 版本）
+========================================
+Scientific and Data Intensive Computing MSc
+Scientists and engineers are tackling ever more complex problems, most of which do not admit analytical solutions and must be solved numerically. Numerical methods can only play an even more important role in the future as we face even bigger challenges. Therefore, skilled scientific programmers are in high demand in industry and academia and will drive forward much of the future economy.
+[此段因页面辅助功能文本截断，按同页屏幕显示补录]
+On this page
+Key information
+Entry requirements
+About this course
+Course structure
+Modules
+Fieldwork and placement
+Contact hours
+Fees and funding
+Why study this course at UCL?
+What this course will give you
+Open days and events
+How to apply
+Get in touch
+Key information
+tab group Key information by study mode
+tab (selected) Full-time, Value: 1
+tab (settable) Part-time, Value: 0
+Full-time
+STUDY MODE Full-time
+DURATION 1 calendar year
+FEES (2027/28) UK students: £16,800 per year International: £44,400 per year
+APPLICATION DEADLINES Status: Open Applicants who require a visa 19 Oct 2026 - 25 Jun 2027 Applications close at 5pm UK time Applicants who do not require a visa 19 Oct 2026 - 27 Aug 2027
+QUALIFICATION
+Master of Science (MSc)
+LOCATION
+London, Bloomsbury
+DEPARTMENT
+Physics and Astronomy Visit department
+COURSE STARTS
+September 2027
+Entry requirements
+Normally a first-class Bachelors degree in science, engineering or a related subject and with a strong interest in computing or an overseas qualification of the equivalent standard. Students with a first degree in Finance, Management, Actuarial Science or related subjects will not normally be accepted.
+English language requirements
+Equivalent qualifications
+Country-specific information, including details of when UCL representatives are ... International Students website .
+For this course, please contact our UCL Graduate Admissions team .
+About this course
+This MSc course offers an in-depth and rigorous training in computational and data intensive science, designed to equip students with advanced computational skills applicable across a wide range of scientific and engineering disciplines. Combining state-of-the-art computational techniques with real-world scientific problems, this course develops highly skilled computational scientists and engineers who can harness the power of numerical methods and data-intensive approaches to solve complex problems.
+Students will gain expertise in key areas such as high-performance computing, data analytics, and advanced numerical simulations, all while learning to critically evaluate and interpret computational results in the context of their specific field. The course stands at the intersection of traditional scientific disciplines and modern computing, giving students a competitive edge by integrating cutting-edge computational tools with scientific inquiry.
+By bridging the gap between computing and scientific research, graduates will be well-prepared to tackle some of the most challenging problems in fields such as physics, biology, engineering, environmental science, and beyond. Whether pursuing a career in industry or academia, this MSc opens doors to roles that require deep technical knowledge, innovative problem-solving skills, and the ability to manage and interpret large-scale data sets.
+Who this course is for
+Course structure
+tab group Course structure by attendance mode
+tab (selected) Full-time, Value: 1
+tab (settable) Part-time, Value: 0
+Full-time
+Duration: 1 calendar year
+The course is made up of modules to the value of 180 credits. The course consists of a research essay 30 credits, five optional core modules 75 credits and one elective module 15 credits or a dissertation/report 60 credits plus either 6 optional core modules 90 credits and two elective modules 30 credits.
+Optional core modules cover topics in Advanced Programming, Model Building and Optimisation, Machine Learning and Data Statistics. Students can choose from a large selection of elective modules across the faculties of MAPS and Engineering. These modules should be chosen to support the individual projects.
+Term 1: Students should take three or four taught modules from among their choice of six or eight taught modules. These could be optional and elective modules.
+Term 2: Students should take the remaining of their six or eight taught modules, which could be optional or a combination of optional and elective modules.
+In addition, students taking research essays will work on their essay during the first and second terms, and must submit their literature review at the end of Term 2.
+Term 3: Students will focus full-time on their individual research project consisting of a supervised topic and a written project report submitted at the end of August. As part of the project report, students may submit documented code through a public repository, including some unit testing and must present their individual projects in September.
+Modules
+Modules are assessed in the academic year in which they are taken. The balance of compulsory and optional modules varies from programme to programme. Module content and availability is subject to change.
+Please note that the list of compulsory modules given here is indicative. Up to 10 optional modules per year are displayed for this course: this may not be the full range of optional modules available for selection. This information is published a long time in advance of enrolment and module content and availability is subject to change. Modules that are in use for the current academic year are linked for further information. Where no link is present, further information is not yet available. For more detail regarding module availability, please contact the department.
+tab group Modules by year
+tab (selected) Year 1, Value: 1
+Year 1
+Compulsory modules
+Scientific Computing Individual Research Project (PHAS0077)
+Optional modules
+Information Retrieval and Data Mining (COMP0084)
+Numerical Optimisation (COMP0120)
+Research Computing with C++ (COMP0210)
+Research Software Engineering with Python (COMP0233)
+Numerical Methods (MATH0033)
+Computational and Simulation Methods (MATH0086)
+Research Essay (PHAS0001)
+Statistical Analysis of Data (PHAS0083)
+Techniques of High-Performance Computing (PHAS0102)
+Machine Learning with Big Data (SPCE0038)
+Teaching and learning methods
+Fieldwork and placement information
+Typical contact hours and hours of self-directed study
+Types of assessment
+Accessibility

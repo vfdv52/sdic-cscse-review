@@ -1,0 +1,24 @@
+# 复制到自己的工作目录后填写；这份文件含个人信息，不要提交到任何公开仓库
+name_zh: 张三
+name_en: San Zhang
+cert_no: "1202600000000"          # 初次认证书编号
+cert_date: "2026-12-20"            # 初次认证书出具日期
+award_month: 2026年12月             # 获得学位年月（认证书写法）
+awarded_on: "2026-12-01"           # 成绩单 Date of Award
+transcript_path: 成绩单.pdf          # 只作内部证据定位
+cert_path: 留服认证.pdf
+sign_date: 2026年12月20日
+purpose: 求职（国企 / 考公 / 事业单位）
+purpose_short: 求职（国企、考公、事业单位）
+academic_session: 2025/26
+# 成绩单上的全部模块代码（含 PHAS0077；读 Research Essay 的含 PHAS0001）
+modules: [COMP0120, COMP0197, COMP0210, COMP0233, PHAS0102, SPCE0038, PHAS0001, PHAS0077]
+essay_title: ""                     # Research Essay 题目（未读则留空）
+thesis_title: "Your Dissertation Title"
+thesis_topic: 某类问题的计算方法研究            # 复核理由末句：学位论文为……
+thesis_summary: ""                  # 个人陈述里 1 句话介绍论文做了什么（可留空）
+previous_review: false
+output_root: ./复核材料               # 生成 01_提交材料 / 02_过程资料
+# 两个确认点：粘贴用户原话。留空则 case 停在"待确认"
+confirm_a_reply: ""
+confirm_b_reply: ""

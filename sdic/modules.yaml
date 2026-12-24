@@ -1,0 +1,195 @@
+# UCL MSc Scientific and Data Intensive Computing 模块库
+# verified: true  = 2025/26 课描原文已核（sources/ucl/ 与 sources/ucl/wayback/），国内对应已在 2026-12 成功案例中使用
+# verified: false = 只有课名，课描未取；对应仅为课名层面候选。使用前必须补 excerpt/desc/stmt 并把 verified 改为 true
+#
+# 字段：
+#   kind      taught | essay | project
+#   dept      开设系（COMP = 计算机科学系，写进个人陈述第二段）
+#   slug/wb   UCL Module Catalogue 路径 / Internet Archive 时间戳（None = 只有现行版）
+#   excerpt   课描英文原文摘录（进证据表）
+#   desc      课程内容中文概述（进课程对照表）
+#   stmt      个人陈述第二段里的一句话写法
+#   area      复核理由第三段的领域名
+#   thu/ustc  国内对应课名（须在 domestic.yaml 中存在），"—" 表示该校不对应
+#   overlap   对应理由（课名型，basis=official_title）
+
+COMP0120:
+  verified: true
+  kind: taught
+  en: Numerical Optimisation
+  zh: 数值优化
+  credits: 15
+  dept: COMP
+  slug: numerical-optimisation-COMP0120
+  wb: "20250618165926"
+  session_note: Internet Archive 存档页标明 Module deliveries for 2025/26
+  excerpt: "Unconstrained optimization methods e.g.: line-search, trust region, gradient descent, conjugate gradient, Newton, Quasi-Newton, inexact Newton. Constrained optimization theory e.g.: ... duality, KKT conditions. Constrained optimization methods ... penalty, barrier and augmented Lagrangian methods, interior point methods. Non-smooth optimization e.g., subgradient calculus, proximal operator, operator splitting, ADMM"
+  desc: 系统讲授数值最优化方法：无约束优化的最优性条件及线搜索、信赖域、梯度下降、共轭梯度、牛顿与拟牛顿法；约束优化的对偶与 KKT 条件，罚函数、障碍函数、增广拉格朗日与内点法；非光滑优化中的次梯度、近端算子、算子分裂与 ADMM，并以编程实现和结果分析考核。
+  stmt: 数值优化（无约束与约束优化理论、牛顿与拟牛顿法、内点法与 ADMM）
+  area: 数值优化
+  thu: 最优化方法
+  ustc: 优化理论
+  overlap: 双方课程名称均直接指向最优化理论与方法
+
+COMP0197:
+  verified: true
+  kind: taught
+  en: Applied Deep Learning
+  zh: 应用深度学习
+  credits: 15
+  dept: COMP
+  slug: applied-deep-learning-COMP0197
+  wb: "20250925124043"
+  session_note: Internet Archive 存档页标明 Module deliveries for 2025/26
+  excerpt: "A systematic overview of deep neural network architectures and their training strategies. Introduction of detailed methodologies used in designing convolutional neural networks and recurrent neural networks. Introduction of detailed methodologies in developing, regularising and evaluating neural network-based applications."
+  desc: 系统介绍深度神经网络结构及其训练策略，讲授卷积神经网络与循环神经网络的设计方法，以及神经网络应用的开发、正则化与评估；通过编程实践完成图像分类、分割、检测及文本与语音处理等任务。
+  stmt: 应用深度学习（卷积与循环神经网络的设计、训练与评估）
+  area: 深度学习
+  thu: 深度学习
+  ustc: 计算机视觉
+  overlap: 原校课程讲授深度神经网络方法，并以图像分类、分割与检测等计算机视觉任务为主要实践内容；国内课程名称分别指向深度学习与计算机视觉
+
+COMP0210:
+  verified: true
+  kind: taught
+  en: Research Computing with C++
+  zh: C++ 科研计算
+  credits: 15
+  dept: COMP
+  slug: research-computing-with-c-COMP0210
+  wb: "20250618165923"
+  session_note: Internet Archive 存档页标明 Module deliveries for 2025/26
+  excerpt: "Write safe, extensible, performant C++17 using templates, object-oriented design, programming patterns and other modern techniques and language features ... Profile and optimise C++ code for performance. Write parallel code targeting multi-core CPUs using OpenMP, and multi-node distributed systems using MPI."
+  desc: 面向数值密集型科研计算的现代 C++ 程序设计：模板、面向对象设计与设计模式，CMake 构建与单元测试，编译、调试与性能剖析工具；并讲授基于 OpenMP 的多核并行编程与基于 MPI 的多节点分布式并行编程。
+  stmt: C++ 科研计算（现代 C++ 程序设计、性能剖析以及 OpenMP 与 MPI 并行编程）
+  area: C++ 科研计算与并行编程
+  thu: 计算科学与工程中的并行编程技术
+  ustc: 并行程序设计
+  overlap: 原校课程以科研计算中的 OpenMP/MPI 并行编程为主要内容之一，国内课程名称指向并行程序设计
+
+COMP0233:
+  verified: true
+  kind: taught
+  en: Research Software Engineering with Python
+  zh: Python 科研软件工程
+  credits: 15
+  dept: COMP
+  slug: research-software-engineering-with-python-COMP0233
+  wb: "20241227104659"
+  session_note: 2024/25 存档版与 2026/27 现行版课程描述逐词一致，2025/26 内容未变
+  excerpt: "Version control tools and collaborative workflow. Research data in Python. Software testing (unit-tests, negative tests, mocking) and debugging. Management and development of software projects (licensing, style, documentation, development methodologies and organisation). Construction, design and refactoring of software following object-oriented principles. Software optimisation and profiling."
+  desc: 讲授协作式软件开发全过程：git 版本控制与协作流程，借助项目管理工具进行需求、代码评审与持续集成，软件测试与调试，文档、许可与开发方法（敏捷与瀑布模型比较），面向对象设计与代码重构，以及程序性能分析与优化。
+  stmt: Python 科研软件工程（版本控制、软件测试、项目管理与面向对象设计）
+  area: 科研软件工程
+  thu: 软件项目管理
+  ustc: 高级软件工程
+  overlap: 原校课程讲授软件开发过程、项目管理与工程方法，国内课程名称指向软件工程与软件项目管理
+
+PHAS0102:
+  verified: true
+  kind: taught
+  en: Techniques of High-Performance Computing
+  zh: 高性能计算技术
+  credits: 15
+  dept: PHAS
+  slug: techniques-of-high-performance-computing-PHAS0102
+  wb: "20241227011243"
+  session_note: 2024/25 存档版与 2026/27 现行版课程描述逐词一致，2025/26 内容未变
+  excerpt: "Part 1: HPC Technologies Design of HPC Systems Parallelization Technologies ... Part 2: An introduction to many-core technologies via OpenCL ... Differences between CPUs and GPUs ... Part 3: Sparse matrices and linear algebra ... Iterative solvers"
+  desc: 介绍高性能计算系统设计与并行化技术，基于 OpenCL 的众核与 GPU 编程，稀疏矩阵存储、稀疏矩阵向量乘、稀疏 LU 分解与迭代求解器及预条件技术，并实现粒子模拟加速与谱方法求解偏微分方程。
+  stmt: 高性能计算技术（OpenCL 众核与 GPU 编程、稀疏矩阵与迭代求解器）
+  area: 高性能计算
+  thu: 并行计算
+  ustc: 并行与分布式计算
+  overlap: 原校课程讲授高性能计算系统与并行化技术，国内课程名称指向并行计算
+
+SPCE0038:
+  verified: true
+  kind: taught
+  en: Machine Learning with Big Data
+  zh: 大数据机器学习
+  credits: 15
+  dept: SPCE
+  slug: machine-learning-with-big-data-SPCE0038
+  wb: "20251203191800"
+  session_note: Internet Archive 存档页标明 Module deliveries for 2025/26
+  excerpt: "Foundations of machine learning (e.g. overview of ML, training, data wrangling, scikit-learn, performance analysis, gradient descent) Machine learning methods (e.g. logistic regression, neural networks, decision trees, ensemble learning and random forests, dimensionality reduction) Deep learning (e.g. TensorFlow, deep neural networks, CNNs, RNNs, Autoencoders) Data formats and curation (e.g. data pipelines, data version control, databases, big-data computing)"
+  desc: 讲授机器学习基础（模型训练、数据处理、性能分析与梯度下降），逻辑回归、决策树、集成学习与随机森林、降维等经典方法，深度神经网络、卷积与循环网络及自编码器，以及数据管道、数据库与大数据计算等数据管理内容。
+  stmt: 大数据机器学习（经典机器学习方法、深度学习与大数据计算）
+  area: 大数据机器学习
+  thu: 机器学习
+  ustc: 机器学习与知识发现
+  overlap: 双方课程名称均直接指向机器学习
+
+PHAS0001:
+  verified: true
+  kind: essay
+  en: Research Essay
+  zh: 研究综述
+  credits: 30
+  dept: PHAS
+  slug: research-essay-PHAS0001
+  wb: "20240722182303"
+  session_note: 2024/25 存档版与 2026/27 现行版课程描述逐词一致，2025/26 内容未变
+  excerpt: "The aim of the module is to develop the student’s independent research skills, by requiring them to undertake and perform an extended literature review."
+  desc: 在导师指导下完成的研究综述环节，独立规划并撰写科研论文格式的文献综述。
+
+PHAS0077:
+  verified: true
+  kind: project
+  en: Scientific Computing Individual Research Project
+  zh: 科学计算个人研究项目（学位论文）
+  credits: 60
+  dept: PHAS
+  slug: scientific-computing-individual-research-project-PHAS0077
+  wb: null
+  session_note: 仅现行 2026/27 版可读；本项为学位论文，只作实践与研究环节说明
+  excerpt: "This module aims encourage independent research skills by requiring students to a research project with a programming component. At the end of the project, the student is required to submit a detailed project report, written in the same style as a scientific paper, to submit for marking a copy of their program and to give a 20-minute presentation of their results."
+  desc: 含编程实现的独立研究项目，提交科研论文格式的项目报告、程序代码并进行答辩。
+
+# ---------- 以下为项目页列出的其他可选模块：课描未取，仅课名候选 ----------
+# 国内候选课名均取自 sources/ 中两校方案的正式课表；用前需把对应课加入 domestic.yaml
+
+COMP0084:
+  verified: false
+  kind: taught
+  en: Information Retrieval and Data Mining
+  zh: 信息检索与数据挖掘
+  credits: 15
+  dept: COMP
+  slug: information-retrieval-and-data-mining-COMP0084
+  area: 信息检索与数据挖掘
+  candidates: {thu: ["Web 与信息检索 80240573", "数据挖掘：原理与算法 80240373"], ustc: ["高级数据库系统 COMP6108P（较弱）"]}
+
+MATH0033:
+  verified: false
+  kind: taught
+  en: Numerical Methods
+  zh: 数值方法
+  credits: 15
+  dept: MATH
+  slug: numerical-methods-MATH0033
+  area: 数值方法
+  candidates: {thu: ["高等数值分析 60420024", "高等数值算法与应用 70240353"], ustc: ["并行算法 COMP6102P（较弱）"]}
+
+MATH0086:
+  verified: false
+  kind: taught
+  en: Computational and Simulation Methods
+  zh: 计算与模拟方法
+  credits: 15
+  dept: MATH
+  slug: computational-and-simulation-methods-MATH0086
+  area: 计算与模拟方法
+  candidates: {thu: ["物理仿真 80470363"], ustc: ["计算机系统建模与仿真 COMP6206P"]}
+
+PHAS0083:
+  verified: false
+  kind: taught
+  en: Statistical Analysis of Data
+  zh: 数据统计分析
+  credits: 15
+  dept: PHAS
+  slug: statistical-analysis-of-data-PHAS0083
+  area: 数据统计分析
+  candidates: {thu: ["统计学习理论与应用 70240413"], ustc: ["机器学习与知识发现 COMP6110P（与 SPCE0038 共用时需避免重复）"]}

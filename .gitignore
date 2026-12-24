@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+*.pyc
+student.yaml
+复核材料/
