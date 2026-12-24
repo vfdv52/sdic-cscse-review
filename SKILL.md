@@ -1,9 +1,9 @@
 ---
-name: cscse-review-playbook
-description: 留服（CSCSE）认证专业复核实战手册，分两版：专业版面向 UCL MSc Scientific and Data Intensive Computing（复核为「计算机科学与技术（科学与数据密集型计算）」，2026-12 已有成功案例，附课描、对照方案和一键生成脚本）；通用版面向其他学校和专业，在 cscse-review 引擎之上补充本案例验证过的做法。用户提到留服复核、专业领域补充、一级学科、UCL SDIC 复核时使用。
+name: sdic-cscse-review
+description: SDIC 留服认证复核：留服（CSCSE）认证专业领域复核指南，分两版：专业版面向 UCL MSc Scientific and Data Intensive Computing（复核为「计算机科学与技术（科学与数据密集型计算）」，2026-12 已有成功案例，附课描、对照方案和一键生成脚本）；通用版面向其他学校和专业，在 cscse-review 引擎之上补充本案例验证过的做法。用户提到留服复核、专业领域补充、一级学科、UCL SDIC 复核时使用。
 ---
 
-# 留服专业复核实战手册
+# SDIC 留服认证复核
 
 本手册把一次成功的复核整理成可复用的流程。执行规则和材料生成脚本来自开源引擎 cscse-review（ZephyrFZS/cscse-review v2.6.0，MIT，安装在 `~/.claude/skills/cscse-review`）；本手册补充引擎里没有的实战经验，并给出 UCL SDIC 专业的现成材料。
 
